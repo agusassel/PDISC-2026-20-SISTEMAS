@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Guardería Náutica</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Guardería Náutica</h1>
+
+        <h3>Lanchas dentro: <span id="dentro"></span></h3>
+
+        <input id="nombre" placeholder="Nombre o matrícula de la lancha">
+
+        <button onclick="ingresar()">Registrar ingreso</button>
+        <button onclick="retirar()">Registrar salida</button>
+
+        <h2>Lanchas dentro de la guardería</h2>
+        <ul id="lista"></ul>
+
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
