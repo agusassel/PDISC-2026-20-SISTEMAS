@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cables y Cargadores</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Stock de Accesorios</h1>
+
+        <h3>Cables HDMI: <span id="hdmi"></span></h3>
+        <h3>Cargadores: <span id="cargadores"></span></h3>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="modificar('hdmi', 1)">Agregar HDMI</button>
+        <button onclick="modificar('hdmi', -1)">Vender HDMI</button>
+
+        <button onclick="modificar('cargadores', 1)">Agregar cargadores</button>
+        <button onclick="modificar('cargadores', -1)">Vender cargadores</button>
+
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
