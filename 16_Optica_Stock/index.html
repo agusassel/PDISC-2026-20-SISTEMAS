@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Armazones y Cristales</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Stock de Óptica</h1>
+
+        <h3>Armazones: <span id="armazones"></span></h3>
+        <h3>Cristales: <span id="cristales"></span></h3>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="modificar('armazones', 1)">Agregar armazones</button>
+        <button onclick="modificar('armazones', -1)">Retirar armazones</button>
+
+        <button onclick="modificar('cristales', 1)">Agregar cristales</button>
+        <button onclick="modificar('cristales', -1)">Retirar cristales</button>
+
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
