@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Control de Barricas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Control de Barricas</h1>
+
+        <h3>Llenas: <span id="llenas"></span></h3>
+        <h3>Vacías: <span id="vacias"></span></h3>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="llenar()">Registrar llenado</button>
+        <button onclick="vaciar()">Registrar vaciado</button>
+
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
