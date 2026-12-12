@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Repuestos de Bicicletas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Repuestos de Bicicletas</h1>
+
+        <h3>Cámaras: <span id="camaras"></span></h3>
+        <h3>Cubiertas: <span id="cubiertas"></span></h3>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="modificar('camaras', 1)">Agregar cámaras</button>
+        <button onclick="modificar('camaras', -1)">Vender cámaras</button>
+
+        <button onclick="modificar('cubiertas', 1)">Agregar cubiertas</button>
+        <button onclick="modificar('cubiertas', -1)">Vender cubiertas</button>
+
+        <p id="mensaje"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
