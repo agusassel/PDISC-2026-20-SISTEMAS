@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cajones de Bebidas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Control de Cajones</h1>
+
+        <h2>Cajones disponibles: <span id="stock"></span></h2>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="ingresar()">Registrar ingreso</button>
+        <button onclick="retirar()">Registrar salida</button>
+
+        <h3>Movimientos</h3>
+        <ul id="lista"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
