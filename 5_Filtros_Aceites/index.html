@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Filtros y Aceites</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Control de Filtros y Aceites</h1>
+
+        <h3>Filtros: <span id="filtros"></span></h3>
+        <h3>Aceites: <span id="aceites"></span></h3>
+
+        <input type="number" id="cantidad" placeholder="Cantidad">
+
+        <button onclick="agregar('filtros')">Agregar filtros</button>
+        <button onclick="vender('filtros')">Vender filtros</button>
+
+        <button onclick="agregar('aceites')">Agregar aceites</button>
+        <button onclick="vender('aceites')">Vender aceites</button>
+
+        <p id="mensaje"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
