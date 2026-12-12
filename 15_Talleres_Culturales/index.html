@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Talleres Culturales</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Inscripciones a Talleres</h1>
+
+        <input id="nombre" placeholder="Nombre del participante">
+
+        <select id="taller">
+            <option value="">Seleccionar taller</option>
+            <option>Pintura</option>
+            <option>Música</option>
+            <option>Teatro</option>
+            <option>Danza</option>
+        </select>
+
+        <button onclick="inscribir()">Inscribir participante</button>
+
+        <h2>Inscripciones</h2>
+        <ul id="lista"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
