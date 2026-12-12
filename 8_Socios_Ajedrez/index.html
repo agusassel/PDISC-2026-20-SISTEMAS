@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Socios de Ajedrez</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Socios de Ajedrez</h1>
+
+        <input id="nombre" placeholder="Nombre del socio">
+        <select id="nivel">
+            <option value="">Seleccionar nivel</option>
+            <option>Principiante</option>
+            <option>Intermedio</option>
+            <option>Avanzado</option>
+        </select>
+
+        <button onclick="agregarSocio()">Registrar socio</button>
+
+        <h2>Socios registrados</h2>
+        <ul id="lista"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
